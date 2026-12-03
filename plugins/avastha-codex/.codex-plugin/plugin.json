@@ -1,0 +1,23 @@
+{
+  "name": "avastha-codex",
+  "version": "0.8.30",
+  "description": "Quote, protect, and run local Codex coding tasks with Avastha.",
+  "requires_local_executor": true,
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Avastha for Codex",
+    "shortDescription": "Protect local coding tasks",
+    "longDescription": "Preview repository quotes, explicitly lock a price, run Codex locally, and inspect usage and settlement status.",
+    "developerName": "Avastha",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "logo": "./assets/avastha.svg",
+    "composerIcon": "./assets/avastha.svg",
+    "defaultPrompt": "Get an Avastha quote for a local Codex coding task."
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

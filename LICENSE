@@ -1,0 +1,26 @@
+Avastha for Codex
+Copyright (c) 2026 Avastha Ltd. All rights reserved.
+
+Avastha Ltd ("Avastha") grants you a personal, non-exclusive, non-transferable
+and revocable licence to install and use this plugin, unmodified, to access
+Avastha's services from OpenAI Codex.
+
+You may not:
+- copy, redistribute, sublicense, sell or publish the plugin, in whole or in
+  part;
+- modify it or make works based on it, except where the law expressly allows;
+- use it, or any part of it, with any service other than Avastha's, or to build
+  a competing product or service.
+
+Avastha's services are subject to their own terms
+(https://beta.avastha.dev/app/terms). Third-party components in the plugin are under
+their own licences (see THIRD_PARTY_NOTICES.md), and nothing here limits your
+rights under those licences.
+
+THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NON-INFRINGEMENT. TO THE EXTENT THE LAW ALLOWS, AVASTHA IS NOT LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE PLUGIN OR ITS USE.
+
+This licence ends automatically if you break its terms, and you must then stop
+using the plugin and delete it. It is governed by the laws of England and Wales.
