@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "avastha-local": {
+      "command": "node",
+      "args": [
+        "./scripts/server.mjs"
+      ],
+      "cwd": "."
+    }
+  }
+}

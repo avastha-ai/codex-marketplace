@@ -1,0 +1,23 @@
+{
+  "name": "avastha-codex",
+  "version": "0.10.1",
+  "description": "Avastha estimates the cost of Codex tasks. With an Avastha balance, you can lock a fixed price.",
+  "requires_local_executor": true,
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Avastha for Codex",
+    "shortDescription": "Know the price of your prompts before running them",
+    "longDescription": "Avastha estimates the cost of Codex tasks. With an Avastha balance, you can lock a fixed price.",
+    "developerName": "Avastha",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "logo": "./assets/avastha.svg",
+    "composerIcon": "./assets/avastha.svg",
+    "defaultPrompt": "Get an Avastha quote for a local Codex coding task."
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
