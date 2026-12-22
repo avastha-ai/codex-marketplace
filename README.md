@@ -15,3 +15,7 @@ codex plugin marketplace add Avastha-AI/codex-marketplace && codex plugin add av
 ```sh
 codex plugin marketplace upgrade avastha && codex plugin add avastha-codex@avastha
 ```
+
+## Report a problem
+
+Avastha is in beta. If something goes wrong, ask Codex to **report a problem to Avastha** in the chat where it happened, or email [feedback@avastha.dev](mailto:feedback@avastha.dev).

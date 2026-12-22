@@ -12,7 +12,7 @@ After an estimate, type 'fixed' and press Enter to see fixed prices. Approving a
 
 ## Report a problem
 
-If something goes wrong, ask Codex to **report a problem to Avastha** in the chat where it happened, or email [feedback@avastha.dev](mailto:feedback@avastha.dev).
+Avastha is in beta. If something goes wrong, ask Codex to **report a problem to Avastha** in the chat where it happened, or email [feedback@avastha.dev](mailto:feedback@avastha.dev).
 
 ## Policies
 

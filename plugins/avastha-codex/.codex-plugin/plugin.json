@@ -1,6 +1,6 @@
 {
   "name": "avastha-codex",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Avastha estimates the cost of Codex tasks. With an Avastha balance, you can lock a fixed price.",
   "requires_local_executor": true,
   "hooks": "./hooks/hooks.json",
